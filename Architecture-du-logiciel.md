@@ -1,0 +1,1 @@
+![OpenIMU-Architecture](OpenIMU/doc/OpenIMU-Architecture.png)
