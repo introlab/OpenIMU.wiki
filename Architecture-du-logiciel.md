@@ -25,7 +25,18 @@ La partie traitement de données (back-end) de l'application s’occupe de commu
 * Temps d’activité
 * Transformée de fourrier
 
+Le module de traitement a été développé en Python. C’est un langage interprété ce qui constitue un grand avantage pour notre projet. En effet notre projet avait comme ambition de faciliter l’importation de modules de traitement et leur édition. 
+
+La lisibilité du code écrit en Python est aussi très intéressante dans le cadre d’un produit axé vers des utilisateurs dont les connaissances techniques en programmation ne sont pas très avancées. Plusieurs membres de l’équipe ont de l’expérience avec Python. 
+
+Aussi plusieurs librairies de traitement de données sont disponibles pour ce langage, faisant de ce dernier un choix très solide pour le développement du module de traitement.
+
+Nous avons choisi Flask comme framework pour notre RESTful API. Ce choix vient de l’expérience de l’équipe avec ce dernier ainsi que sa simplicité et sa puissance.
+
+Nous utilisons Marshmallow pour la sérialisation pour son intégration avec Flask et l’usage des schémas pour décrire les fichiers JSON.
+
 Ce module de traitement de données est sous forme de RESTful web service. Chaque requête est donc traitée par une ressource qui va exécuter une tâche très spécifique, et retourner le résultat.
+
 Le tableau ci-dessous décrit chaque ressource et la tâche qu’elle réalise.
 Nous avons choisi d’utiliser le format JSON pour la communication avec ce module.
 Notre base de données est un serveur MongoDB.
@@ -44,5 +55,13 @@ Notre base de données est un serveur MongoDB.
 | Position               | Permet de rajouter des positions de centrale inertielle en base de données (bras, jambe, coup, tête)     |
 
 #Affichage des résultats
+
+Nous avons utilisé la librairie graphique Qt et le langage de programmation C++, afin de réaliser l’interface graphique. 
+Ce choix a été fait à la demande du client ; en effet ce dernier désirait une application logicielle multiplateforme, facilement portable. 
+
+De plus notre client qui souhaite continuer le développement d'application, à une équipe familière avec ce langage et cette librairie. 
+
+La partie C++ communique avec le backend et affiche les résultats des traitements.
+
 
 #Sauvegarde en base de données
