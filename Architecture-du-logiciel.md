@@ -30,6 +30,19 @@ Le tableau ci-dessous décrit chaque ressource et la tâche qu’elle réalise.
 Nous avons choisi d’utiliser le format JSON pour la communication avec ce module.
 Notre base de données est un serveur MongoDB.
 
+| Ressource              | Description   |
+| ---------------------- |:-------------:|
+| insertRecord           | Insertion/concaténation des données d'un enregistrement dans la base de données |
+| insertAlgorithmResults | Insertion des résultats d'un algorithme dans la base de données|
+| getRecords             | Retourne les enregistrements présents en base de données.     |
+| getAlgorithmResults    | Retourne les résultats des algorithmes présents en base de données     |
+| renameRecord           | Renommer les enregistrements      |
+| GetData                | Retourne les données des capteurs pour un enregistrement spécifique      |
+| Delete                 | Supprime un enregistrement spécifique     |
+| RunAlgo                | Exécute un algorithme spécifique     |
+| AlgoList               | Retourne la liste des algorithmes disponibles    |
+| Position               | Permet de rajouter des positions de centrale inertielle en base de données (bras, jambe, coup, tête)     |
+
 #Affichage des résultats
 
 #Sauvegarde en base de données
