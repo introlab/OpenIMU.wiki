@@ -36,8 +36,12 @@ Nous avons choisi Flask comme framework pour notre RESTful API. Ce choix vient d
 
 Nous utilisons Marshmallow pour la sérialisation pour son intégration avec Flask et l’usage des schémas pour décrire les fichiers JSON.
 
+Voir les fichiers dans le répertoire [lib_openimu](https://github.com/introlab/OpenIMU/tree/master/PythonAPI/lib/lib_openimu)
+
 ##Service web
 Ce module de traitement de données est sous forme de RESTful web service. Chaque requête est donc traitée par une ressource qui va exécuter une tâche très spécifique, et retourner le résultat.
+
+Voir les fichiers dans le répertoire [PythonAPI/src](https://github.com/introlab/OpenIMU/tree/master/PythonAPI/src)
 
 Le tableau ci-dessous décrit chaque ressource et la tâche qu’elle réalise.
 Nous avons choisi d’utiliser le format JSON pour la communication avec ce module.
@@ -76,5 +80,18 @@ De plus notre client qui souhaite continuer le développement d'application, à 
 
 La partie C++ communique avec le backend et affiche les résultats des traitements.
 
+L'algorithme choisi possède un champ permettant de savoir quel type d'affichage on doit utiliser pour ses résultats (voir self.dispType).
+
+Du côté C++, c'est un différent widget qui sera créé selon le type d'affichage. En ce moment, nous n'avons pas énormément de types d'affichages, mais il ne serait pas compliqué d'en ajouter quelques un. Les widget se trouvent dans le répertoire [widgets](https://github.com/introlab/OpenIMU/tree/master/applicationOpenimu/app/widgets). La classe ResultsTabWidget va se charger de lire le type d'affichage lorsqu'il désérialise les résultats (voir [AlgorithmOutputInfoSerializer](https://github.com/introlab/OpenIMU/blob/master/applicationOpenimu/app/algorithm/AlgorithmOutputInfoSerializer.h))
+
+
 
 #Sauvegarde en base de données
+
+Afin d’emmagasiner les données acquises et les résultats des traitements, nous avons choisi d’utiliser une base de données. Nous avons une quantité importante de données (par exemple 50 échantillons de 14 bits par seconde pour chacun des trois capteurs sur trois axes). 
+
+La structure de ces données peut varier selon les types de capteurs utilisés. Il a fallu donc choisir une base de données qui répond le mieux aux exigences de notre projet tout en restant open source.
+
+C'est pour cela que nous avons choisi MongoDB qui est open source et utilise des documents ayant une structure en JSON ce qui donne un schéma dénormalisé et dynamique.
+
+On peut accéder à la base de données directement par Mongo, mais le logiciel utilise l'API Python et les requêtes HTTP pour le faire.
