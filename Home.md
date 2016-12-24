@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki d'OpenIMU!
 
-OpenImu est un logiciel gratuit et Open Source en cours de développement qui permet de traiter de données provenant de centrales inertielles dans le cadre de la réadaptation physique. 
+OpenIMU est un logiciel gratuit et Open Source en cours de développement qui permet de traiter de données provenant de centrales inertielles dans le cadre de la réadaptation physique. 
 
 Ces traitements ont pour but d’analyser les mouvements d’un patient afin de constater l’état de sa condition physique, mais aussi de pouvoir faciliter le partage d’algorithmes entre chercheurs cliniciens et comparer objectivement deux algorithmes effectuant un traitement similaire (par exemple deux compteurs de pas).
 
