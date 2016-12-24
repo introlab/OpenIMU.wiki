@@ -10,7 +10,7 @@ Le mandat a été donné à l'équipe de développement aux étudiants au début
 
 La première phase du projet s'est achevée en décembre 2016.
 
-Les membres de l'équipe sont:
+Les membres de l'équipe originale sont:
 
 * Olivier Charbonneau
 * Marc-Antoine Dépelteau
