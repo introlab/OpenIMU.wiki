@@ -12,9 +12,9 @@ La première phase du projet s'est achevée en décembre 2016.
 
 Les membres de l'équipe sont:
 
-*Olivier Charbonneau
-*Marc-Antoine Dépelteau
-*Michaël Deslauriers-Roy
-*Stéphane Diallo
-*Rémi Drolet
-*Mohamed Amine Lharch
+* Olivier Charbonneau
+* Marc-Antoine Dépelteau
+* Michaël Deslauriers-Roy
+* Stéphane Diallo
+* Rémi Drolet
+* Mohamed Amine Lharch
