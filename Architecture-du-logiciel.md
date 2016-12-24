@@ -58,13 +58,13 @@ Notre base de données est un serveur MongoDB.
 
 
 ##Création d'un nouvel algorithme
-1 Copier le fichier Python template ''template.py'' situé dans le répertoire [algos](https://github.com/introlab/OpenIMU/tree/master/PythonAPI/lib/algos).
-2 Renommer le fichier pour qu'il aille le nom désiré.
-3 Modifier et compléter le fichier pour qu'il effectue le traitement voulu. Voir les consignes dans le fichier Python.
+* 1 Copier le fichier Python template ''template.py'' situé dans le répertoire [algos](https://github.com/introlab/OpenIMU/tree/master/PythonAPI/lib/algos).
+* 2 Renommer le fichier pour qu'il aille le nom désiré.
+* 3 Modifier et compléter le fichier pour qu'il effectue le traitement voulu. Voir les consignes dans le fichier Python.
 Il est aussi possible d'ajouter des paramètres et des spécifier quel type de graphique nous souhaitons avoir à l'affichage (voir self.dispType).
-4 Lancer l'application OpenIMU
-5 Cliquer sur Algorithme > Ajouter algorithme et choisissez votre fichier Python.
-6 La liste des algorithmes existants sera rafraîchie et comprendra votre nouvel algorithme.
+* 4 Lancer l'application OpenIMU
+* 5 Cliquer sur Algorithme > Ajouter algorithme et choisissez votre fichier Python.
+* 6 La liste des algorithmes existants sera rafraîchie et comprendra votre nouvel algorithme.
  
 #Affichage des résultats
 
