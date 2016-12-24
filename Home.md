@@ -1,4 +1,4 @@
-Bienvenue sur le wiki d'OpenIMU!
+# Bienvenue sur le wiki d'OpenIMU!
 
 OpenImu est un logiciel gratuit et Open Source en cours de développement qui permet de traiter de données provenant de centrales inertielles dans le cadre de la réadaptation physique. 
 
