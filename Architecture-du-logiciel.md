@@ -25,6 +25,7 @@ La partie traitement de données (back-end) de l'application s’occupe de commu
 * Temps d’activité
 * Transformée de fourrier
 
+##Explications
 Le module de traitement a été développé en Python. C’est un langage interprété ce qui constitue un grand avantage pour notre projet. En effet notre projet avait comme ambition de faciliter l’importation de modules de traitement et leur édition. 
 
 La lisibilité du code écrit en Python est aussi très intéressante dans le cadre d’un produit axé vers des utilisateurs dont les connaissances techniques en programmation ne sont pas très avancées. Plusieurs membres de l’équipe ont de l’expérience avec Python. 
@@ -35,6 +36,7 @@ Nous avons choisi Flask comme framework pour notre RESTful API. Ce choix vient d
 
 Nous utilisons Marshmallow pour la sérialisation pour son intégration avec Flask et l’usage des schémas pour décrire les fichiers JSON.
 
+##Service web
 Ce module de traitement de données est sous forme de RESTful web service. Chaque requête est donc traitée par une ressource qui va exécuter une tâche très spécifique, et retourner le résultat.
 
 Le tableau ci-dessous décrit chaque ressource et la tâche qu’elle réalise.
@@ -54,6 +56,16 @@ Notre base de données est un serveur MongoDB.
 | AlgoList               | Retourne la liste des algorithmes disponibles    |
 | Position               | Permet de rajouter des positions de centrale inertielle en base de données (bras, jambe, coup, tête)     |
 
+
+##Création d'un nouvel algorithme
+1 Copier le fichier Python template ''template.py'' situé dans le répertoire [algos](https://github.com/introlab/OpenIMU/tree/master/PythonAPI/lib/algos).
+2 Renommer le fichier pour qu'il aille le nom désiré.
+3 Modifier et compléter le fichier pour qu'il effectue le traitement voulu. Voir les consignes dans le fichier Python.
+Il est aussi possible d'ajouter des paramètres et des spécifier quel type de graphique nous souhaitons avoir à l'affichage (voir self.dispType).
+4 Lancer l'application OpenIMU
+5 Cliquer sur Algorithme > Ajouter algorithme et choisissez votre fichier Python.
+6 La liste des algorithmes existants sera rafraîchie et comprendra votre nouvel algorithme.
+ 
 #Affichage des résultats
 
 Nous avons utilisé la librairie graphique Qt et le langage de programmation C++, afin de réaliser l’interface graphique. 
