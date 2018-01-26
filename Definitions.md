@@ -1,5 +1,5 @@
 ## Epoch
-It is the time used for analysis (in seconds). Epoch length varies according to multiple factors in the algorithms (age,etc.).
+It is the time used for analysis (in seconds). Epoch length varies according to multiple factors in the evaluation algorithms (age,etc.).
 
 ## Counts
 Individual acceleration samples are simply summed through the epoch. It is not a velocity approximation. Samples need to be band-limited and filtered before use. On three-axis accelerometers, samples are specified as the vector magnitude (square root of the sum of each squared acceleration axis value).
