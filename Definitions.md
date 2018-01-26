@@ -1,7 +1,7 @@
 ## Epoch
 
-## Count
-Individual samples are simply summed through the epoch.
+## Counts
+Individual acceleration samples are simply summed through the epoch. It is not a velocity approximation. Samples need to be band-limited and filtered before use. On three-axis accelerometers, samples are specified as the vector magnitude (square root of the sum of each squared acceleration axis value).
 
 ## MET
 
