@@ -1,6 +1,7 @@
 ## Epoch
 
 ## Count
+Individual samples are simply summed through the epoch.
 
 ## MET
 
